@@ -50,6 +50,23 @@ Frontend URL:
 
 - `http://localhost:4173`
 
+## Run Everything At Once
+
+From the project root:
+
+```bash
+cd ~/fault-tolerant-transfers
+docker-compose up -d --build
+```
+
+Project URLs:
+
+- Frontend: `http://localhost:4173`
+- Backend Health: `http://localhost:7000/api/health`
+- Backend Database Page: `http://localhost:7000/database`
+- Adminer: `http://localhost:8081`
+- PostgreSQL Host Port: `localhost:5433`
+
 ## Demo Flow For Presentation
 
 1. Open the frontend at `http://localhost:4173`
